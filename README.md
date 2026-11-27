@@ -1,4 +1,4 @@
-# NewChaosInsurgency (v1.3)
+# NewChaosInsurgency (v2.0)
 SCP: Classified Site plugin
 
 Заменяет дефолтную роль повстанца на новую. 
